@@ -6,11 +6,12 @@
   <meta name="description" content="Jerrenny R. Casabal, BI analyst in the Philippines with experience in global property reporting, operational analytics, and AI-assisted reporting automation.">
   <meta name="theme-color" content="#171829">
   <title>Jerrenny Casabal | BI & Reporting Automation</title>
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=7">
   <script src="sample/sample-data.js" defer></script>
   <script src="demo.js?v=3" defer></script>
   <script src="sample/power-bi-demo-data.js" defer></script>
   <script src="power-bi.js" defer></script>
+  <script src="hero-gallery.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -29,13 +30,41 @@
           <p class="lede">I’m Jerrenny R. Casabal, a BI analyst in the Philippines. I build reporting tools that help teams compare spreadsheets, catch data issues, and prepare recurring exports.</p>
           <div class="actions"><a class="button" href="#demo">Try the workbook demo</a><a class="text-link" href="#projects">Explore my work</a></div>
         </div>
-        <div class="hero-art">
-          <div class="hero-window">
-            <div class="window-label"><span>Excel Export Builder</span><span class="window-lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
-            <a href="#export-builder"><img src="assets/export.png" width="1374" height="910" alt="Excel Export Builder with a regional sales file loaded and four fields selected for export" fetchpriority="high"></a>
-          </div>
-          <p class="hero-caption">Configuring a reusable Excel export</p>
-        </div>
+        <section class="hero-art" id="hero-gallery" aria-label="Project screenshots">
+          <figure class="hero-slide" id="preview-export">
+            <div class="hero-window">
+              <div class="window-label"><span>Excel Export Builder</span><span class="window-lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
+              <a class="hero-preview" href="#export-builder" aria-label="Explore Excel Export Builder">
+                <img src="assets/export.png" width="1374" height="910" alt="Excel Export Builder with a regional sales file loaded and four fields selected for export" fetchpriority="high">
+              </a>
+            </div>
+            <figcaption>Configuring a reusable Excel export</figcaption>
+          </figure>
+          <figure class="hero-slide" id="preview-comparison" hidden>
+            <div class="hero-window">
+              <div class="window-label"><span>Workbook Comparison</span><span class="window-lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
+              <a class="hero-preview" href="#comparison" aria-label="Explore Workbook Comparison">
+                <img src="assets/comparison-main.png" width="720" height="575" alt="Windows app with fields for the original and updated workbooks and the reconciliation report">
+              </a>
+            </div>
+            <figcaption>Comparing two versions of a workbook</figcaption>
+          </figure>
+          <figure class="hero-slide" id="preview-power-bi" hidden>
+            <div class="hero-window">
+              <div class="window-label"><span>Power BI case study</span><span class="window-lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
+              <a class="hero-preview" href="#power-bi" aria-label="Explore the Power BI case study">
+                <img src="assets/power-bi-overview.png" width="692" height="565" alt="Sales overview with 2024 revenue and margin cards and category revenue bars using synthetic data">
+              </a>
+            </div>
+            <figcaption>Exploring sales and profitability with synthetic data</figcaption>
+          </figure>
+          <fieldset class="hero-gallery-picker" hidden>
+            <legend>Choose a project screenshot</legend>
+            <label><input type="radio" name="hero-preview" value="preview-export" checked><span><img src="assets/export.png" alt="" width="1374" height="910">Export Builder</span></label>
+            <label><input type="radio" name="hero-preview" value="preview-comparison"><span><img src="assets/comparison-main.png" alt="" width="720" height="575">Workbook Comparison</span></label>
+            <label><input type="radio" name="hero-preview" value="preview-power-bi"><span><img src="assets/power-bi-overview.png" alt="" width="692" height="565">Power BI</span></label>
+          </fieldset>
+        </section>
       </div>
     </section>
     <section class="demo-section" id="demo" aria-labelledby="demo-title">
