@@ -3,19 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Jerrenny R. Casabal, BI analyst in the Philippines. Explore desktop tools for Excel reconciliation, recurring exports, and reporting automation.">
+  <meta name="description" content="Jerrenny R. Casabal, BI analyst in the Philippines. Explore a Power BI sales case study, Excel reconciliation, and reporting automation.">
   <meta name="theme-color" content="#171829">
   <title>Jerrenny Casabal | BI & Reporting Automation</title>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script src="sample/sample-data.js" defer></script>
   <script src="demo.js?v=3" defer></script>
+  <script src="sample/power-bi-demo-data.js" defer></script>
+  <script src="power-bi.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header">
     <nav class="wrap nav" aria-label="Main navigation">
       <a class="identity" href="./"><span class="monogram" aria-hidden="true">JC</span> Jerrenny Casabal</a>
-      <div class="nav-links"><a href="#demo">Demo</a><a href="#projects">Work</a><a href="#experience">Experience</a><a class="nav-contact" href="#contact">Contact</a></div>
+      <div class="nav-links"><a href="#demo">Demo</a><a href="#power-bi">Power BI</a><a href="#projects">Work</a><a class="nav-contact" href="#contact">Contact</a></div>
     </nav>
   </header>
   <main id="main">
@@ -68,7 +70,50 @@
         </div>
       </div>
     </section>
-    <section class="work wrap" id="projects" aria-labelledby="work-title">
+    <section class="work wrap" id="power-bi" aria-labelledby="power-bi-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Power BI case study</p><h2 id="power-bi-title">Sales &amp; profitability</h2></div>
+        <p>I built a five-page Power BI report for a BI analyst assessment using 2022–2024 sales, product costs, and workforce data. This web preview adapts the report’s Overview page using synthetic figures.</p>
+      </div>
+      <div class="power-bi-grid">
+        <article class="bi-panel" aria-labelledby="bi-overview-title">
+          <div class="window-label demo-titlebar"><span id="bi-overview-title">Sales overview</span><span class="window-lights" aria-hidden="true"><i></i><i></i><i></i></span></div>
+          <div class="bi-body">
+            <div class="bi-toolbar">
+              <label for="bi-year">Reporting year</label>
+              <select id="bi-year" disabled>
+                <option value="all">2022–2024</option>
+                <option value="2022">2022</option>
+                <option value="2023">2023</option>
+                <option value="2024">2024</option>
+              </select>
+            </div>
+            <p id="bi-status" role="status">Loading the synthetic sample.</p>
+            <dl class="bi-metrics">
+              <div><dt>Revenue</dt><dd id="bi-revenue">—</dd></div>
+              <div><dt>Gross profit</dt><dd id="bi-profit">—</dd></div>
+              <div><dt>Gross margin</dt><dd id="bi-margin">—</dd></div>
+              <div><dt>Units sold</dt><dd id="bi-units">—</dd></div>
+            </dl>
+            <h3>Revenue by category</h3>
+            <ul class="bi-bars" id="bi-bars"></ul>
+            <p class="bi-note">Synthetic data. Revenue is price × quantity. Gross profit is revenue minus total production costs.</p>
+          </div>
+        </article>
+        <div class="bi-pages">
+          <h3>Inside the Power BI report</h3>
+          <dl>
+            <div><dt>Overview</dt><dd>Monthly and annual revenue, gross margin, and category profitability.</dd></div>
+            <div><dt>Products &amp; Pricing</dt><dd>Compare selling prices with unit costs and identify below-cost sales by subcategory.</dd></div>
+            <div><dt>Sales Representatives</dt><dd>Review representative scorecards, revenue trends, gross profit, and below-cost sales.</dd></div>
+            <div><dt>Workforce &amp; Payroll</dt><dd>Compare department headcount, monthly payroll, and average monthly salary.</dd></div>
+            <div><dt>Findings &amp; Recommendations</dt><dd>Summarize business findings and document data quality limitations for reviewers.</dd></div>
+          </dl>
+          <a class="text-link" href="#experience">View my BI experience</a>
+        </div>
+      </div>
+    </section>
+    <section class="work wrap excel-work" id="projects" aria-labelledby="work-title">
       <div class="section-heading">
         <div><p class="eyebrow">Selected work</p><h2 id="work-title">Reporting tools</h2></div>
         <p>Two Windows apps for recurring Excel workflows. Screenshots use synthetic data.</p>
