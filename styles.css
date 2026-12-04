@@ -229,6 +229,8 @@ figcaption { width: fit-content; color: var(--ink); background: var(--light); pa
 .contact { padding-block: clamp(2.5rem, 6vw, 4.5rem); background: #e6e0f3; border-block: 1px solid #aaa1bd; }
 .contact-inner { align-items: center; }
 .contact .actions { justify-content: flex-end; margin: 0; }
+.contact .linkedin-button { background: #285590; color: #fff; box-shadow: 3px 3px 0 #263253; }
+.contact .linkedin-button:hover { background: #1e4377; }
 .footer-inner { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; padding-block: 1rem; color: var(--muted); }
 .footer-inner span { margin-right: auto; }
 
