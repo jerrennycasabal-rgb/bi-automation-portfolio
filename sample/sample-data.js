@@ -1,4 +1,4 @@
-/* Serialized from the downloadable XLSX sample and its generated report. */
+/* Source rows serialized from the downloadable synthetic workbooks. */
 const workbookSample = {
   "original": {
     "Project Pipeline": [
@@ -121,66 +121,5 @@ const workbookSample = {
         8
       ]
     ]
-  },
-  "details": [
-    [
-      "Worksheet",
-      "Change Type",
-      "Record Key",
-      "Column Name",
-      "Original Value",
-      "Updated Value",
-      "Original Row",
-      "Updated Row",
-      "Note"
-    ],
-    [
-      "Project Pipeline",
-      "Record Removed",
-      "00587",
-      null,
-      null,
-      null,
-      5,
-      null,
-      "Project ID: 00587; Project: Maple Court; Region: South; Status: Planned; Owner: Team C"
-    ],
-    [
-      "Project Pipeline",
-      "Record Added",
-      "00603",
-      null,
-      null,
-      null,
-      null,
-      5,
-      "Project ID: 00603; Project: Willow Arcade; Region: South; Status: Planned; Owner: Team C"
-    ],
-    [
-      "Project Pipeline",
-      "Value Changed",
-      "00412",
-      "Status",
-      "Planned",
-      "In review",
-      2,
-      3,
-      "Record moved from row 2 to row 3."
-    ],
-    [
-      "Regional Targets",
-      "Value Changed",
-      "North",
-      "Actual",
-      9,
-      11,
-      2,
-      2,
-      null
-    ]
-  ],
-  "sheets": [
-    "Project Pipeline",
-    "Regional Targets"
-  ]
+  }
 };
