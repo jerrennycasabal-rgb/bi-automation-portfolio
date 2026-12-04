@@ -39,7 +39,7 @@ img { display: block; width: 100%; height: auto; }
 
 .hero { color: var(--light); background: radial-gradient(ellipse at 82% 48%, #33365c, transparent 62%), var(--dark); isolation: isolate; position: relative; }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(circle, #b6b0dc54 1px, transparent 1.5px) 0 0 / 1.1rem 1.1rem; mask-image: linear-gradient(90deg, transparent 15%, #0009); }
-.hero-grid, .section-heading, .experience, .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); }
+.hero-grid, .section-heading, .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); }
 .hero-grid { align-items: center; padding-block: clamp(3.8rem, 8vw, 6.6rem); }
 .eyebrow { color: #565187; font: 700 .875rem/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; }
 .hero .eyebrow { color: var(--lavender); }
@@ -128,11 +128,29 @@ figcaption { width: fit-content; color: var(--ink); background: var(--light); pa
 .project-copy dl { display: grid; gap: .65rem; margin-block: 1rem; }
 .project-copy dt { font-weight: 750; }
 .project-copy .stack { display: flex; flex-wrap: wrap; gap: .6rem; border-top: 1px solid var(--line); padding-top: .7rem; color: #514681; font: 700 .875rem/1.5 var(--mono); }
-.experience { align-items: start; border-top: 1px solid var(--line); }
-.experience h2, .contact h2 { margin-bottom: .85rem; }
-.role + .role { border-top: 1px solid var(--line); margin-top: .9rem; padding-top: .9rem; }
-.role h3 { font-size: 1.24rem; }
-.role .role-title { color: #514681; font-weight: 650; }
+.experience { border-top: 1px solid var(--line); }
+.career-list { display: grid; list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.career-entry {
+  display: grid;
+  grid-template-columns: minmax(10rem, .26fr) minmax(0, 1fr);
+  gap: clamp(1rem, 3vw, 2.4rem);
+  padding-block: 1.3rem;
+  border-bottom: 1px solid var(--line);
+}
+.career-entry .career-date { color: #514681; font: 700 .9rem/1.5 var(--mono); padding-top: .2rem; }
+.career-entry article { max-width: 54rem; }
+.career-entry h3 { font: 700 clamp(1.12rem, 2.5vw, 1.5rem)/1.25 var(--mono); }
+.career-entry .role-title { color: #514681; font-weight: 700; margin-block: .2rem .5rem; }
+.career-entry ul { display: grid; gap: .35rem; margin: .6rem 0 0; padding-inline-start: 1.2rem; color: var(--muted); }
+.career-entry li::marker { color: #6652aa; }
+.skills-section { margin-top: clamp(1.8rem, 4vw, 3rem); }
+.skills-section h3 { font: 700 1.4rem/1.3 var(--mono); margin-bottom: .75rem; }
+.capabilities { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.capabilities article { padding: 1rem; background: #fffcf6; border: 1px solid var(--line); border-top: 3px solid #6652aa; }
+.capabilities h4 { margin: 0 0 .45rem; font: 700 1rem/1.35 var(--mono); }
+.capabilities a { color: #4c3986; }
+.experience .education { margin-top: 1rem; }
+.contact h2 { margin-bottom: .85rem; }
 .contact { padding-block: clamp(2.5rem, 6vw, 4.5rem); background: #e6e0f3; border-block: 1px solid #aaa1bd; }
 .contact-inner { align-items: center; }
 .contact .actions { justify-content: flex-end; margin: 0; }
@@ -140,11 +158,15 @@ figcaption { width: fit-content; color: var(--ink); background: var(--light); pa
 .footer-inner span { margin-right: auto; }
 
 @media (max-width: 800px) {
-  .hero-grid, .section-heading, .experience, .contact-inner, .project, .project.reverse, .power-bi-grid { grid-template-columns: minmax(0, 1fr); }
+  .hero-grid, .section-heading, .contact-inner, .project, .project.reverse, .power-bi-grid { grid-template-columns: minmax(0, 1fr); }
   .hero-art { width: min(100%, 36rem); }
   .section-heading, .contact-inner { gap: .9rem; }
   .project figure { order: 2; }
   .contact .actions { justify-content: flex-start; }
+}
+@media (max-width: 660px) {
+  .career-entry, .capabilities { grid-template-columns: minmax(0, 1fr); }
+  .career-entry { gap: .4rem; }
 }
 @media (max-width: 500px) {
   .wrap { width: calc(100% - 2rem); }
