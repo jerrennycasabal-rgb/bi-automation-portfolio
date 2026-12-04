@@ -76,6 +76,17 @@ h2 { font-size: clamp(2rem, 4.4vw, 3.6rem); margin-top: .4rem; }
 .section-heading { align-items: end; margin-bottom: 1.7rem; }
 .section-heading > p, .project-copy > p, dd, .experience p, .contact p { color: var(--muted); }
 .demo-section { background: #e6e0f3; border-bottom: 1px solid #a39cb4; }
+.sample-case { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: center; gap: 1rem 2rem; padding: clamp(1rem, 3vw, 1.8rem); margin-bottom: 1rem; background: #fffcf6; border: 1px solid #867b9b; box-shadow: 4px 4px 0 #c8bddc; }
+.sample-case h3 { margin: .35rem 0 .5rem; font: 700 clamp(1.25rem, 2.6vw, 1.85rem)/1.14 var(--mono); letter-spacing: -.045em; }
+.sample-case h3 + p { color: var(--muted); }
+.sample-case code { color: #423274; font: 700 .95rem var(--mono); }
+.sample-case-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .45rem; margin-bottom: .65rem; }
+.sample-case-metrics div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding: .38rem .55rem; background: #eee9f8; border: 1px solid #cdc2e3; }
+.sample-case-metrics dt { font-size: .875rem; line-height: 1.25; }
+.sample-case-metrics dd { color: #423274; font: 700 1.5rem/1.25 var(--mono); }
+.sample-case button { cursor: pointer; }
+.sample-case button:disabled { opacity: .55; cursor: default; }
+#comparison-output { scroll-margin-top: 1rem; }
 .demo-panel { min-width: 0; background: var(--dark); border: 1px solid #504c6f; box-shadow: 6px 6px 0 #bcb1d2; color: var(--light); color-scheme: dark; }
 .demo-titlebar { border-bottom: 1px solid #5c577d; background: var(--panel); }
 .desktop-note { margin-bottom: .85rem; padding: .7rem .9rem; background: #f4effa; border: 1px solid #867b9b; border-inline-start: 4px solid #6652aa; }
@@ -229,6 +240,7 @@ figcaption { width: fit-content; color: var(--ink); background: var(--light); pa
   .contact .actions { justify-content: flex-start; }
 }
 @media (max-width: 660px) {
+  .sample-case { grid-template-columns: minmax(0, 1fr); }
   .workbook-inputs, .key-settings, .export-settings { grid-template-columns: minmax(0, 1fr); }
   .comparison-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .career-entry, .capabilities, .workbench, .personal-grid { grid-template-columns: minmax(0, 1fr); }

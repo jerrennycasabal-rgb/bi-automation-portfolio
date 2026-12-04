@@ -5,6 +5,7 @@
   const keySettings = document.querySelector("#key-settings");
   const run = document.querySelector("#run-comparison");
   const reset = document.querySelector("#load-comparison-sample");
+  const featuredSample = document.querySelector("#run-featured-sample");
   const message = document.querySelector("#comparison-status");
   const output = document.querySelector("#comparison-output");
   const counts = document.querySelector("#comparison-counts");
@@ -311,6 +312,14 @@
   });
   reset.disabled = false;
   reset.addEventListener("click", loadSample);
+  featuredSample.disabled = false;
+  featuredSample.addEventListener("click", () => {
+    document.querySelector("#comparison-tab").click();
+    loadSample();
+    form.requestSubmit();
+    document.querySelector("#comparison-results-title").focus({ preventScroll: true });
+    output.scrollIntoView({ block: "start" });
+  });
   views.addEventListener("change", switchView);
   worksheet.addEventListener("change", render);
   changeType.addEventListener("change", render);

@@ -6,10 +6,10 @@
   <meta name="description" content="Jerrenny R. Casabal, BI analyst in the Philippines with experience in global property reporting, operational analytics, and AI-assisted reporting automation.">
   <meta name="theme-color" content="#171829">
   <title>Jerrenny Casabal | BI & Reporting Automation</title>
-  <link rel="stylesheet" href="styles.css?v=10">
+  <link rel="stylesheet" href="styles.css?v=11">
   <script src="sample/sample-data.js" defer></script>
   <script src="vendor/dist/xlsx.mini.min.js" defer></script>
-  <script src="demo.js?v=4" defer></script>
+  <script src="demo.js?v=5" defer></script>
   <script src="export-demo.js" defer></script>
   <script src="sample/power-bi-demo-data.js" defer></script>
   <script src="power-bi.js" defer></script>
@@ -75,6 +75,21 @@
           <div><p class="eyebrow">Interactive app demos</p><h2 id="demo-title">Try the reporting tools</h2></div>
           <p>Try two workflows from my Windows apps in your browser. Compare workbook versions or build a tailored export from a spreadsheet.</p>
         </div>
+        <article class="sample-case" aria-labelledby="sample-case-title">
+          <div>
+            <p class="eyebrow">Workbook Comparison · Synthetic sample</p>
+            <h3 id="sample-case-title">What changed in this week’s workbook?</h3>
+            <p>A new project was added, another was removed, and project <code>00412</code> moved from Planned to In review. The report traces each change back to its source row.</p>
+          </div>
+          <div>
+            <dl class="sample-case-metrics">
+              <div><dt>Record added</dt><dd>1</dd></div>
+              <div><dt>Record removed</dt><dd>1</dd></div>
+              <div><dt>Values changed</dt><dd>2</dd></div>
+            </dl>
+            <button type="button" class="button" id="run-featured-sample" disabled>Run the sample</button>
+          </div>
+        </article>
         <aside class="desktop-note" aria-label="Browser demos and Windows launchers">
           <p><strong>Browser demos only.</strong> The full apps run on Windows. From each project folder, open Workbook Comparison with <code>Compare Workbooks.bat</code> or Excel Export Builder with <code>Export Builder.bat</code>.</p>
         </aside>
@@ -102,7 +117,7 @@
               <p id="comparison-status" role="status">Enable JavaScript to run the comparison.</p>
             </form>
             <div id="comparison-output" hidden>
-            <h3>3. Review results</h3>
+            <h3 id="comparison-results-title" tabindex="-1">3. Review results</h3>
             <dl id="comparison-counts" class="comparison-counts"></dl>
             <fieldset class="filters" id="views" disabled>
               <legend>Workbook view</legend>
