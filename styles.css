@@ -78,6 +78,8 @@ h2 { font-size: clamp(2rem, 4.4vw, 3.6rem); margin-top: .4rem; }
 .demo-section { background: #e6e0f3; border-bottom: 1px solid #a39cb4; }
 .demo-panel { min-width: 0; background: var(--dark); border: 1px solid #504c6f; box-shadow: 6px 6px 0 #bcb1d2; color: var(--light); color-scheme: dark; }
 .demo-titlebar { border-bottom: 1px solid #5c577d; background: var(--panel); }
+.desktop-note { margin-bottom: .85rem; padding: .7rem .9rem; background: #f4effa; border: 1px solid #867b9b; border-inline-start: 4px solid #6652aa; }
+.desktop-note code { color: #423274; font: 700 .9rem var(--mono); }
 .demo-tabs { display: flex; gap: .45rem; flex-wrap: wrap; }
 .demo-tabs button { padding: .6rem .8rem; color: var(--ink); background: #f4effa; border: 1px solid #867b9b; border-bottom: 0; font: 700 .9rem var(--mono); cursor: pointer; }
 .demo-tabs button[aria-selected="true"] { background: var(--panel); border-color: var(--panel); color: var(--light); }
